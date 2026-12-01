@@ -51,11 +51,11 @@ Bamo Printing	A custom packaging and printing order platform.
 
 Some of these projects are works in progress. Technologies and public repository links can be added as each project is published.
 📈 GitHub Overview
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=abdoodev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdoodev&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdoodev&theme=tokyonight" width="95%" alt="GitHub profile summary" />
 
 
-<img width="80%" src="https://streak-stats.demolab.com?user=abdoodev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></div>🐍 Contribution Graph
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdoodev&theme=tokyonight" width="47%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdoodev&theme=tokyonight" width="47%" alt="Most used languages" /></div>🐍 Contribution Graph
 <div align="center"><img src="https://raw.githubusercontent.com/abdoodev/abdoodev/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" /></div>🤝 Let's Connect
 <div align="center"><a href="https://www.linkedin.com/in/habbi-abderrazak-08b2a6337/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
